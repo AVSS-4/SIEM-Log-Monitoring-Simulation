@@ -103,9 +103,9 @@ Findings & Recommendations
 
 ## Report
 
-The complete investigation report is available in the repository:
+The complete investigation report is available below:
 
-📄 **Incident_Investigation_Report.pdf**
+[Incident Investigation Report](report/Incident_Investigation_Report.pdf)
 
 ---
 
