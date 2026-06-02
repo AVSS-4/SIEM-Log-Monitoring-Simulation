@@ -1,0 +1,36 @@
+2026-06-05 09:00:12 User Login User=john SourceIP=192.168.201.21 Status=Success
+2026-06-05 09:02:44 User Login User=sarah SourceIP=192.168.201.34 Status=Success
+2026-06-05 09:05:16 File Access User=john Resource=HR_Documents.xlsx
+2026-06-05 09:07:32 User Login User=admin SourceIP=192.168.201.12 Status=Success
+2026-06-05 09:09:01 User Logout User=admin
+2026-06-05 09:11:15 Network Connection SourceIP=192.168.201.55 Destination=Server01
+2026-06-05 09:11:28 Network Connection SourceIP=192.168.201.55 Destination=Server01
+2026-06-05 09:11:42 Network Connection SourceIP=192.168.201.55 Destination=Server01
+2026-06-05 09:12:03 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:12:09 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:12:16 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:12:23 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:12:31 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:12:39 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:12:47 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:12:54 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:13:02 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:13:09 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Failed
+2026-06-05 09:13:18 Authentication Attempt User=admin SourceIP=192.168.201.55 Status=Success
+2026-06-05 09:13:31 Administrative Session Started User=admin SourceIP=192.168.201.55
+2026-06-05 09:13:58 User Enumeration Executed User=admin
+2026-06-05 09:14:21 Security Group Enumeration User=admin
+2026-06-05 09:14:44 Privilege Escalation User=admin Result=Success
+2026-06-05 09:15:11 Configuration Change User=admin Target=AuthenticationPolicy
+2026-06-05 09:15:37 Configuration Change User=admin Target=RemoteAccessPolicy
+2026-06-05 09:16:05 Account Creation User=backup_admin CreatedBy=admin
+2026-06-05 09:16:31 Account Added To Administrators User=backup_admin
+2026-06-05 09:17:08 Sensitive File Access User=admin Resource=Finance_Data.xlsx
+2026-06-05 09:17:42 Sensitive File Access User=admin Resource=Employee_Records.xlsx
+2026-06-05 09:18:16 Archive Created User=admin File=Collected_Data.zip
+2026-06-05 09:18:51 Outbound Connection User=admin Destination=ExternalHost
+2026-06-05 09:19:27 Administrative Session Ended User=admin
+2026-06-05 09:19:40 User Logout User=admin
+2026-06-05 09:22:11 User Login User=sarah SourceIP=192.168.201.34 Status=Success
+2026-06-05 09:24:03 File Access User=sarah Resource=Sales_Report.xlsx
+2026-06-05 09:25:46 User Logout User=sarah
